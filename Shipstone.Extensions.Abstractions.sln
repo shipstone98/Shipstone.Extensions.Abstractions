@@ -1,0 +1,30 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shipstone.Extensions.AbstractionsTest", "tests\Shipstone.Extensions.AbstractionsTest.csproj", "{8EFB2ABE-271C-4D40-AFF1-82A8464D5FD9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shipstone.Extensions.Abstractions", "src\Shipstone.Extensions.Abstractions.csproj", "{51AC3A55-1809-4FA1-92FA-FABBCBB9B796}"
+EndProject
+
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EFB2ABE-271C-4D40-AFF1-82A8464D5FD9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EFB2ABE-271C-4D40-AFF1-82A8464D5FD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EFB2ABE-271C-4D40-AFF1-82A8464D5FD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EFB2ABE-271C-4D40-AFF1-82A8464D5FD9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51AC3A55-1809-4FA1-92FA-FABBCBB9B796}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51AC3A55-1809-4FA1-92FA-FABBCBB9B796}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51AC3A55-1809-4FA1-92FA-FABBCBB9B796}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51AC3A55-1809-4FA1-92FA-FABBCBB9B796}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
